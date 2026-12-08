@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T02:47:07Z",
+  "updatedAt": "2026-12-08T23:54:49Z",
   "notes": "statedYield is best-effort automated (Yahoo fund yield when available) or last issuer print. Always confirm before trading.",
   "funds": [
     {
@@ -13,7 +13,7 @@
       "exemptPct": 0.0,
       "source": "https://funds.alphaarchitect.com/boxetf/",
       "yieldSource": "issuer",
-      "price": 119.33,
+      "price": 119.34,
       "priceAsOf": "2026-12-08"
     },
     {
@@ -26,7 +26,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com/us/products/314116",
       "yieldSource": "yahoo",
-      "price": 100.47,
+      "price": 100.49,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -68,7 +68,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 49.08,
+      "price": 49.075,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -82,7 +82,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 48.36,
+      "price": 48.34,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -96,7 +96,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 48.081,
+      "price": 48.04,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -110,7 +110,7 @@
       "exemptPct": 1.0,
       "source": "https://fpa.com",
       "yieldSource": "yahoo",
-      "price": 43.085,
+      "price": 43.405,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -124,7 +124,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 47.21,
+      "price": 47.16,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -138,7 +138,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 45.5,
+      "price": 45.44,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -152,7 +152,7 @@
       "exemptPct": 0.0,
       "source": "https://www.cambriafunds.com",
       "yieldSource": "yahoo",
-      "price": 25.47,
+      "price": 25.48,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -166,7 +166,7 @@
       "exemptPct": 0.5,
       "source": "https://funds.alphaarchitect.com",
       "yieldSource": "yahoo",
-      "price": 23.885,
+      "price": 23.8994,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -180,7 +180,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 114.47,
+      "price": 114.36,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -194,7 +194,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 95.62,
+      "price": 95.56,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -208,7 +208,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 43.45,
+      "price": 43.36,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -222,7 +222,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 22.9598,
+      "price": 22.8943,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -236,7 +236,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 80.63,
+      "price": 80.38,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     },
@@ -250,7 +250,7 @@
       "exemptPct": 1.0,
       "source": "https://www.pimco.com",
       "yieldSource": "yahoo",
-      "price": 57.93,
+      "price": 57.55,
       "priceAsOf": "2026-12-08",
       "yieldField": "yield"
     }
