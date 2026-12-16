@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T06:20:08Z",
+  "updatedAt": "2026-12-16T21:31:34Z",
   "notes": "statedYield is best-effort automated (Yahoo fund yield when available) or last issuer print. Always confirm before trading.",
   "funds": [
     {
@@ -13,7 +13,7 @@
       "exemptPct": 0.0,
       "source": "https://funds.alphaarchitect.com/boxetf/",
       "yieldSource": "issuer",
-      "price": 119.45,
+      "price": 119.44,
       "priceAsOf": "2026-12-16"
     },
     {
@@ -26,7 +26,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com/us/products/314116",
       "yieldSource": "yahoo",
-      "price": 100.57,
+      "price": 100.58,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -40,7 +40,7 @@
       "exemptPct": 1.0,
       "source": "https://www.goldmansachs.com",
       "yieldSource": "yahoo",
-      "price": 99.99,
+      "price": 100.0,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -68,7 +68,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 49.1411,
+      "price": 49.145,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -82,7 +82,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 48.515,
+      "price": 48.5,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -96,7 +96,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 48.35,
+      "price": 48.31,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -110,7 +110,7 @@
       "exemptPct": 1.0,
       "source": "https://fpa.com",
       "yieldSource": "yahoo",
-      "price": 39.34,
+      "price": 39.7118,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -124,7 +124,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 47.655,
+      "price": 47.56,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -138,7 +138,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 46.09,
+      "price": 45.91,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -152,7 +152,7 @@
       "exemptPct": 0.0,
       "source": "https://www.cambriafunds.com",
       "yieldSource": "yahoo",
-      "price": 25.43,
+      "price": 25.415,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -166,7 +166,7 @@
       "exemptPct": 0.5,
       "source": "https://funds.alphaarchitect.com",
       "yieldSource": "yahoo",
-      "price": 23.625,
+      "price": 23.6744,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -180,7 +180,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 115.43,
+      "price": 115.18,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -194,7 +194,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 96.47,
+      "price": 96.19,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -208,7 +208,7 @@
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 44.13,
+      "price": 43.91,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -222,7 +222,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 23.3753,
+      "price": 23.2053,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -236,7 +236,7 @@
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 82.33,
+      "price": 81.64,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     },
@@ -250,7 +250,7 @@
       "exemptPct": 1.0,
       "source": "https://www.pimco.com",
       "yieldSource": "yahoo",
-      "price": 59.92,
+      "price": 59.06,
       "priceAsOf": "2026-12-16",
       "yieldField": "yield"
     }
