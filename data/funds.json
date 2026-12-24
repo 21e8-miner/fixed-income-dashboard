@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T19:27:52Z",
+  "updatedAt": "2026-12-24T19:24:33Z",
   "notes": "statedYield is best-effort automated (Yahoo fund yield when available) or last issuer print. Always confirm before trading.",
   "funds": [
     {
@@ -13,8 +13,8 @@
       "exemptPct": 0.0,
       "source": "https://funds.alphaarchitect.com/boxetf/",
       "yieldSource": "issuer",
-      "price": 119.54,
-      "priceAsOf": "2026-12-23"
+      "price": 119.56,
+      "priceAsOf": "2026-12-24"
     },
     {
       "ticker": "SGOV",
@@ -22,12 +22,12 @@
       "statedYield": 3.62,
       "duration": 0.1,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://www.ishares.com/us/products/314116",
       "yieldSource": "yahoo",
-      "price": 100.315,
-      "priceAsOf": "2026-12-23",
+      "price": 100.37,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -36,12 +36,12 @@
       "statedYield": 3.57,
       "duration": 0.5,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://www.goldmansachs.com",
       "yieldSource": "yahoo",
-      "price": 100.0699,
-      "priceAsOf": "2026-12-23",
+      "price": 100.12,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -50,12 +50,12 @@
       "statedYield": 3.73,
       "duration": 0.0,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://www.wisdomtree.com",
       "yieldSource": "yahoo",
-      "price": 50.49,
-      "priceAsOf": "2026-12-23",
+      "price": 50.5,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -64,12 +64,12 @@
       "statedYield": 3.94,
       "duration": 0.94,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 49.145,
-      "priceAsOf": "2026-12-23",
+      "price": 49.17,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -78,12 +78,12 @@
       "statedYield": 3.93,
       "duration": 2.0,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 48.395,
-      "priceAsOf": "2026-12-23",
+      "price": 48.43,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -92,12 +92,12 @@
       "statedYield": 4.11,
       "duration": 3.0,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 48.1177,
-      "priceAsOf": "2026-12-23",
+      "price": 48.1443,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -106,12 +106,12 @@
       "statedYield": 4.51,
       "duration": 4.12,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://fpa.com",
       "yieldSource": "yahoo",
-      "price": 41.085,
-      "priceAsOf": "2026-12-23",
+      "price": 41.8,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -120,12 +120,12 @@
       "statedYield": 4.03,
       "duration": 5.0,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 47.225,
-      "priceAsOf": "2026-12-23",
+      "price": 47.253,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -134,12 +134,12 @@
       "statedYield": 4.11,
       "duration": 7.0,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 45.495,
-      "priceAsOf": "2026-12-23",
+      "price": 45.53,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -148,12 +148,12 @@
       "statedYield": 3.6,
       "duration": 3.0,
       "stateTax": "Taxable",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 0.0,
       "source": "https://www.cambriafunds.com",
       "yieldSource": "yahoo",
-      "price": 25.215,
-      "priceAsOf": "2026-12-23",
+      "price": 25.2,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -162,12 +162,12 @@
       "statedYield": 3.02,
       "duration": 3.0,
       "stateTax": "Mixed",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 0.5,
       "source": "https://funds.alphaarchitect.com",
       "yieldSource": "yahoo",
-      "price": 23.97,
-      "priceAsOf": "2026-12-23",
+      "price": 24.005,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -176,12 +176,12 @@
       "statedYield": 3.8,
       "duration": 5.0,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 114.155,
-      "priceAsOf": "2026-12-23",
+      "price": 114.24,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -190,12 +190,12 @@
       "statedYield": 4.14,
       "duration": 5.7,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 95.315,
-      "priceAsOf": "2026-12-23",
+      "price": 95.39,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -204,12 +204,12 @@
       "statedYield": 4.49,
       "duration": 10.0,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://bondbloxxetf.com",
       "yieldSource": "yahoo",
-      "price": 43.37,
-      "priceAsOf": "2026-12-23",
+      "price": 43.39,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -218,12 +218,12 @@
       "statedYield": 4.78,
       "duration": 12.3,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 22.78,
-      "priceAsOf": "2026-12-23",
+      "price": 22.77,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -232,12 +232,12 @@
       "statedYield": 4.8,
       "duration": 15.3,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://www.ishares.com",
       "yieldSource": "yahoo",
-      "price": 79.715,
-      "priceAsOf": "2026-12-23",
+      "price": 79.67,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     },
     {
@@ -246,12 +246,12 @@
       "statedYield": 5.22,
       "duration": 25.0,
       "stateTax": "Exempt",
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "exemptPct": 1.0,
       "source": "https://www.pimco.com",
       "yieldSource": "yahoo",
-      "price": 56.975,
-      "priceAsOf": "2026-12-23",
+      "price": 56.87,
+      "priceAsOf": "2026-12-24",
       "yieldField": "yield"
     }
   ],
